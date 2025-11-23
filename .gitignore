@@ -1,0 +1,23 @@
+# env & OS
+.venv/
+__pycache__/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# runtime
+data/
+datasets/
+*.sqlite
+*.duckdb
+*.parquet
+*.log
+
+# notebooks cache
+.ipynb_checkpoints/
+
+# build artifacts
+dist/
+*.egg-info/
